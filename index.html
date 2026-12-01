@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Name Draw Raffle</title>
+    <link rel="stylesheet" href="./style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="app-title">Name Draw</h1>
+
+      <!-- Global alert area -->
+      <div id="alert" class="alert" role="alert" hidden></div>
+
+      <!-- Setup view: enter names -->
+      <section id="setup-section" aria-label="Enter names">
+        <label class="field-label" for="name-input">
+          Enter one name per line
+        </label>
+        <textarea
+          id="name-input"
+          rows="10"
+          placeholder="Ana&#10;Carlos&#10;Maria&#10;João"
+        ></textarea>
+        <button id="load-btn" class="btn btn-primary" type="button">
+          Load list
+        </button>
+      </section>
+
+      <!-- Drawing view -->
+      <section id="draw-section" aria-label="Drawing" hidden>
+        <div class="counter-row">
+          <span id="counter" class="counter">Drawn: 0 / Total: 0</span>
+          <span id="remaining" class="remaining">Remaining: 0</span>
+        </div>
+
+        <div class="current-slot">
+          <p id="current-name" class="current-name" hidden></p>
+          <p id="complete-msg" class="complete-msg" hidden>
+            List complete — every name has been drawn.
+          </p>
+        </div>
+
+        <div class="actions">
+          <button id="draw-btn" class="btn btn-primary" type="button">
+            Draw next name
+          </button>
+          <button id="reset-btn" class="btn" type="button" disabled>
+            Reset
+          </button>
+          <button id="new-list-btn" class="btn btn-ghost" type="button">
+            New list
+          </button>
+        </div>
+
+        <h2 class="history-title">Drawn so far</h2>
+        <ol id="history" class="history"></ol>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
