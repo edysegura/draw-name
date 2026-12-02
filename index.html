@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,17 +9,18 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta
       name="description"
-      content="A simple, fair raffle draw for your group. No repeats, no guesswork — just a fair draw."
+      content="Um sorteio simples e justo para o seu grupo. Sem nomes repetidos, sem complicação — só um sorteio imparcial."
     />
-    <title>Name Draw Raffle</title>
+    <title>Sorteio de Nomes</title>
     <link rel="canonical" href="https://edysegura.com/draw-name/" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Name Draw" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Sorteio de Nomes" />
     <meta property="og:url" content="https://edysegura.com/draw-name/" />
-    <meta property="og:title" content="Name Draw — Pick a name. Make it fair." />
+    <meta property="og:title" content="Sorteio de Nomes — Escolha um nome. Faça um sorteio justo." />
     <meta
       property="og:description"
-      content="A simple, fair raffle draw for your group. No repeats, no guesswork — just a fair draw."
+      content="Um sorteio simples e justo para o seu grupo. Sem nomes repetidos, sem complicação — só um sorteio imparcial."
     />
     <meta
       property="og:image"
@@ -28,33 +29,33 @@
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Name Draw: pick a name, make it fair, and make it fun." />
+    <meta property="og:image:alt" content="Sorteio de Nomes: sorteie com justiça e diversão." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Name Draw — Pick a name. Make it fair." />
+    <meta name="twitter:title" content="Sorteio de Nomes — Escolha um nome. Faça um sorteio justo." />
     <meta
       name="twitter:description"
-      content="A simple, fair raffle draw for your group. No repeats, no guesswork — just a fair draw."
+      content="Um sorteio simples e justo para o seu grupo. Sem nomes repetidos, sem complicação — só um sorteio imparcial."
     />
     <meta
       name="twitter:image"
       content="https://edysegura.com/draw-name/og-image.png"
     />
-    <meta name="twitter:image:alt" content="Name Draw: pick a name, make it fair, and make it fun." />
+    <meta name="twitter:image:alt" content="Sorteio de Nomes: sorteie com justiça e diversão." />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <main class="container">
-      <h1 class="app-title">Name Draw</h1>
+      <h1 class="app-title">Sorteio de Nomes</h1>
 
-      <!-- Global alert area -->
+      <!-- Área global de avisos -->
       <div id="alert" class="alert" role="alert" hidden></div>
 
-      <!-- Setup view: enter names -->
-      <section id="setup-section" class="setup-card" aria-label="Enter names">
+      <!-- Tela inicial: informe os nomes -->
+      <section id="setup-section" class="setup-card" aria-label="Informe os nomes">
         <label class="field-label" for="name-input">
-          Enter one name per line
+          Digite um nome por linha
         </label>
         <textarea
           id="name-input"
@@ -62,37 +63,37 @@
           placeholder="Ana&#10;Carlos&#10;Maria&#10;João"
         ></textarea>
         <button id="load-btn" class="btn btn-primary" type="button">
-          Load list
+          Carregar lista
         </button>
       </section>
 
-      <!-- Drawing view -->
-      <section id="draw-section" aria-label="Drawing" hidden>
+      <!-- Tela do sorteio -->
+      <section id="draw-section" aria-label="Sorteio" hidden>
         <div class="counter-row">
-          <span id="counter" class="counter">Drawn: 0 / Total: 0</span>
-          <span id="remaining" class="remaining">Remaining: 0</span>
+          <span id="counter" class="counter">Sorteados: 0 / Total: 0</span>
+          <span id="remaining" class="remaining">Restantes: 0</span>
         </div>
 
         <div class="current-slot">
           <p id="current-name" class="current-name" hidden></p>
           <p id="complete-msg" class="complete-msg" hidden>
-            List complete — every name has been drawn.
+            Lista completa — todos os nomes já foram sorteados.
           </p>
         </div>
 
         <div class="actions">
           <button id="draw-btn" class="btn btn-primary" type="button">
-            Draw next name
+            Sortear próximo nome
           </button>
           <button id="reset-btn" class="btn" type="button" disabled>
-            Reset
+            Reiniciar
           </button>
           <button id="new-list-btn" class="btn btn-ghost" type="button">
-            New list
+            Nova lista
           </button>
         </div>
 
-        <h2 class="history-title">Drawn so far</h2>
+        <h2 class="history-title">Sorteados até agora</h2>
         <ol id="history" class="history"></ol>
       </section>
     </main>

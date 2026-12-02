@@ -47,8 +47,8 @@ export function renderStatus(raffle) {
   const total = raffle.names.length;
   const drawn = raffle.drawnCount;
 
-  els.counter.textContent = `Drawn: ${drawn} / Total: ${total}`;
-  els.remaining.textContent = `Remaining: ${total - drawn}`;
+  els.counter.textContent = `Sorteados: ${drawn} / Total: ${total}`;
+  els.remaining.textContent = `Restantes: ${total - drawn}`;
   els.resetBtn.disabled = drawn === 0;
 
   els.history.replaceChildren(

@@ -1,8 +1,9 @@
 {
   "id": "./",
-  "name": "Name Draw Raffle",
-  "short_name": "Name Draw",
-  "description": "Draw names fairly from a list, even when offline.",
+  "lang": "pt-BR",
+  "name": "Sorteio de Nomes",
+  "short_name": "Sorteio",
+  "description": "Faça sorteios simples e justos para o seu grupo, mesmo sem internet.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

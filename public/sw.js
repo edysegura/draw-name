@@ -1,4 +1,4 @@
-const CACHE_NAME = 'name-draw-app-shell-v1';
+const CACHE_NAME = 'name-draw-app-shell-v2';
 const SHELL_ASSET_PATTERN = /\.(?:css|js|svg|webmanifest|png|ico)$/i;
 
 self.addEventListener('install', (event) => {

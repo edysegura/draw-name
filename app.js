@@ -54,7 +54,7 @@ function handleLoad() {
   const names = parseNames(document.getElementById('name-input').value);
 
   if (names.length < 2) {
-    showAlert('Please enter at least 2 names, one per line.');
+    showAlert('Digite pelo menos 2 nomes, um por linha.');
     return;
   }
 
