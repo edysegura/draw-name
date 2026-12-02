@@ -135,6 +135,14 @@ function init() {
 
   const restored = initFromStorage();
   showView(restored ? 'draw' : 'setup');
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker
+      .register(new URL('./sw.js', document.baseURI))
+      .catch((error) => {
+        console.error('Service worker registration failed:', error);
+      });
+  }
 }
 
 init();
