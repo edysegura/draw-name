@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafbfc" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111827" />
     <title>Name Draw Raffle</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
@@ -14,7 +16,7 @@
       <div id="alert" class="alert" role="alert" hidden></div>
 
       <!-- Setup view: enter names -->
-      <section id="setup-section" aria-label="Enter names">
+      <section id="setup-section" class="setup-card" aria-label="Enter names">
         <label class="field-label" for="name-input">
           Enter one name per line
         </label>

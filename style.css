@@ -33,10 +33,41 @@
 
   --radius: 10px;
   --shadow: 0 1px 2px rgba(26, 31, 36, 0.06), 0 4px 16px rgba(26, 31, 36, 0.07);
+
+  color-scheme: light;
 }
 
 * {
   box-sizing: border-box;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink-900: #f3f6f8;
+    --ink-700: #d7dde3;
+    --ink-500: #a6b0ba;
+    --ink-300: #73808d;
+    --ink-150: #35404b;
+    --ink-100: #252e38;
+    --paper: #111827;
+    --surface: #1b2430;
+
+    --accent: #2dd4bf;
+    --accent-strong: #5eead4;
+    --accent-soft: #173f3d;
+    --accent-soft-hover: #20524f;
+
+    --danger: #fda4af;
+    --danger-soft: #40272d;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.20), 0 8px 24px rgba(0, 0, 0, 0.28);
+
+    color-scheme: dark;
+  }
+
+  .alert {
+    border-color: rgba(253, 164, 175, 0.28);
+  }
 }
 
 body {
@@ -80,6 +111,14 @@ body {
 
 /* ---------- Setup view ---------- */
 
+.setup-card {
+  padding: var(--s-3);
+  background: var(--surface);
+  border: 1px solid var(--ink-150);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .field-label {
   display: block;
   font-size: 0.9375rem;
@@ -108,6 +147,14 @@ textarea:focus {
 
 textarea::placeholder {
   color: var(--ink-300);
+}
+
+.setup-card textarea {
+  margin-bottom: var(--s-2);
+}
+
+.setup-card #load-btn {
+  width: 100%;
 }
 
 /* ---------- Buttons ---------- */
